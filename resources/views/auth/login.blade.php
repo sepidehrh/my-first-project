@@ -95,6 +95,9 @@
 
             <label for="password">رمز عبور</label>
             <input type="password" id="password" name="password" >
+ 
+             <a href="{{ route('password.reset.request') }}" class="btn">فراموشی رمز</a>
+
 
             <button type="submit">ورود</button>
         </form>
